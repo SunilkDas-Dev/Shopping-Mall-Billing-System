@@ -23,3 +23,14 @@ This project models a shopping environment where different customer types (Gener
 
 ##  Files & Structure
 
+**Repo description**:  
+  *“Java console application demonstrating OOP via a shopping mall billing system.”*
+
+- **Repository topics**:
+  - `java`
+  - `oop`
+  - `billing-system`
+  - `console-app`
+  - `inheritance`
+
+---
